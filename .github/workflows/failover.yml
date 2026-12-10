@@ -13,7 +13,11 @@ jobs:
 
   failover:
 
-    runs-on: [self-hosted, linux, x64, dns-failover]
+    runs-on:
+      - self-hosted
+      - linux
+      - x64
+      - mstar-dns-failover
 
     timeout-minutes: 10
 
