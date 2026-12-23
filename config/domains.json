@@ -3,5 +3,9 @@
     {
         "name":"monitoring.mstarcorp.vn",
         "type":"A"
-    }   
+    },
+    {
+        "name":"chuky.mstarcorp.vn",
+        "type":"A"
+    } 
 ]
