@@ -11,5 +11,9 @@
     {
         "name":"syncgg.mstarcorp.vn",
         "type":"A"
-    } 
+    }, 
+    {
+        "name":"migrategg.mstarcorp.vn",
+        "type":"A"
+    }    
 ]
