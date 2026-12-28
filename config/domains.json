@@ -7,5 +7,9 @@
     {
         "name":"chuky.mstarcorp.vn",
         "type":"A"
+    },
+    {
+        "name":"syncgg.mstarcorp.vn",
+        "type":"A"
     } 
 ]
